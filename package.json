@@ -1,0 +1,20 @@
+{
+  "name": "genie-docs",
+  "version": "1.0.0",
+  "description": "Genie Documentation - HonKit",
+  "scripts": {
+    "serve": "honkit serve",
+    "build": "honkit build",
+    "init": "honkit init"
+  },
+  "keywords": [
+    "genie",
+    "documentation",
+    "gitbook"
+  ],
+  "author": "Bitplanet Team",
+  "license": "MIT",
+  "devDependencies": {
+    "honkit": "^6.1.7"
+  }
+}

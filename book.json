@@ -1,0 +1,15 @@
+{
+  "title": "Genie Documentation",
+  "description": "Official documentation for Genie - Your AI Assistant in the Cloud",
+  "author": "Bitplanet Team",
+  "language": "en",
+  "gitbook": "3.2.3",
+  "root": ".",
+  "structure": {
+    "readme": "README.md",
+    "summary": "SUMMARY.md"
+  },
+  "plugins": [
+    "-lunr"
+  ]
+}
